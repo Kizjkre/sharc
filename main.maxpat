@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 0.0, -26.0, 640.0, 506.0 ],
+		"rect" : [ 0.0, -52.0, 640.0, 532.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -40,13 +40,103 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-65",
+					"lastchannelcount" : 4,
+					"maxclass" : "mc.live.gain~",
+					"numinlets" : 1,
+					"numoutlets" : 4,
+					"orientation" : 1,
+					"outlettype" : [ "multichannelsignal", "", "float", "list" ],
+					"parameter_enable" : 1,
+					"patching_rect" : [ 145.0, 740.0, 136.0, 59.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 291.0, 408.0, 136.0, 59.0 ],
+					"saved_attribute_attributes" : 					{
+						"valueof" : 						{
+							"parameter_longname" : "mc.live.gain~[2]",
+							"parameter_mmax" : 6.0,
+							"parameter_mmin" : -70.0,
+							"parameter_modmode" : 3,
+							"parameter_shortname" : "mc.live.gain~",
+							"parameter_type" : 0,
+							"parameter_unitstyle" : 4
+						}
+
+					}
+,
+					"varname" : "mc.live.gain~[2]"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-49",
+					"lastchannelcount" : 4,
+					"maxclass" : "mc.live.gain~",
+					"numinlets" : 1,
+					"numoutlets" : 4,
+					"orientation" : 1,
+					"outlettype" : [ "multichannelsignal", "", "float", "list" ],
+					"parameter_enable" : 1,
+					"patching_rect" : [ 87.0, 664.0, 136.0, 59.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 153.0, 408.0, 136.0, 59.0 ],
+					"saved_attribute_attributes" : 					{
+						"valueof" : 						{
+							"parameter_longname" : "mc.live.gain~[1]",
+							"parameter_mmax" : 6.0,
+							"parameter_mmin" : -70.0,
+							"parameter_modmode" : 3,
+							"parameter_shortname" : "mc.live.gain~",
+							"parameter_type" : 0,
+							"parameter_unitstyle" : 4
+						}
+
+					}
+,
+					"varname" : "mc.live.gain~[1]"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-47",
+					"lastchannelcount" : 4,
+					"maxclass" : "mc.live.gain~",
+					"numinlets" : 1,
+					"numoutlets" : 4,
+					"orientation" : 1,
+					"outlettype" : [ "multichannelsignal", "", "float", "list" ],
+					"parameter_enable" : 1,
+					"patching_rect" : [ 29.0, 599.0, 136.0, 59.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 15.0, 408.0, 136.0, 59.0 ],
+					"saved_attribute_attributes" : 					{
+						"valueof" : 						{
+							"parameter_longname" : "mc.live.gain~",
+							"parameter_mmax" : 6.0,
+							"parameter_mmin" : -70.0,
+							"parameter_modmode" : 3,
+							"parameter_shortname" : "mc.live.gain~",
+							"parameter_type" : 0,
+							"parameter_unitstyle" : 4
+						}
+
+					}
+,
+					"varname" : "mc.live.gain~"
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"id" : "obj-117",
 					"maxclass" : "newobj",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 643.0, 621.0, 151.0, 22.0 ],
-					"text" : "random -1. 1. @floatoutput"
+					"patching_rect" : [ 683.0, 621.0, 208.0, 22.0 ],
+					"text" : "random @floatoutput 1 @range -1. 1."
 				}
 
 			}
@@ -57,8 +147,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 474.0, 621.0, 151.0, 22.0 ],
-					"text" : "random -1. 1. @floatoutput"
+					"patching_rect" : [ 474.0, 621.0, 208.0, 22.0 ],
+					"text" : "random @floatoutput 1 @range -1. 1."
 				}
 
 			}
@@ -69,8 +159,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 643.0, 664.0, 59.0, 22.0 ],
-					"text" : "$1 10000"
+					"patching_rect" : [ 683.0, 664.0, 52.0, 22.0 ],
+					"text" : "$1 1000"
 				}
 
 			}
@@ -81,8 +171,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 643.0, 709.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 683.0, 709.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -105,8 +195,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 474.0, 709.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 474.0, 709.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -117,8 +207,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1309.0, 621.0, 151.0, 22.0 ],
-					"text" : "random -1. 1. @floatoutput"
+					"patching_rect" : [ 1517.0, 621.0, 210.0, 22.0 ],
+					"text" : "random @floatoutput 1 @range -1. 1."
 				}
 
 			}
@@ -129,8 +219,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1140.0, 621.0, 151.0, 22.0 ],
-					"text" : "random -1. 1. @floatoutput"
+					"patching_rect" : [ 1307.0, 621.0, 208.0, 22.0 ],
+					"text" : "random @floatoutput 1 @range -1. 1."
 				}
 
 			}
@@ -141,8 +231,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1309.0, 664.0, 59.0, 22.0 ],
-					"text" : "$1 10000"
+					"patching_rect" : [ 1517.0, 664.0, 52.0, 22.0 ],
+					"text" : "$1 1000"
 				}
 
 			}
@@ -153,8 +243,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 1309.0, 709.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 1517.0, 709.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -165,7 +255,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1140.0, 664.0, 52.0, 22.0 ],
+					"patching_rect" : [ 1307.0, 664.0, 52.0, 22.0 ],
 					"text" : "$1 1000"
 				}
 
@@ -177,8 +267,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 1140.0, 709.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 1307.0, 709.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -192,7 +282,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 809.0, 535.0, 24.0, 24.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 386.0, 195.0, 262.0, 262.0 ]
+					"presentation_rect" : [ 1237.0, 24.0, 262.0, 262.0 ]
 				}
 
 			}
@@ -215,8 +305,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 978.0, 621.0, 151.0, 22.0 ],
-					"text" : "random -1. 1. @floatoutput"
+					"patching_rect" : [ 1097.0, 621.0, 208.0, 22.0 ],
+					"text" : "random @floatoutput 1 @range -1. 1."
 				}
 
 			}
@@ -227,8 +317,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 809.0, 621.0, 151.0, 22.0 ],
-					"text" : "random -1. 1. @floatoutput"
+					"patching_rect" : [ 887.0, 621.0, 208.0, 22.0 ],
+					"text" : "random @floatoutput 1 @range -1. 1."
 				}
 
 			}
@@ -239,9 +329,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 978.0, 664.0, 59.0, 22.0 ],
-					"presentation_linecount" : 2,
-					"text" : "$1 10000"
+					"patching_rect" : [ 1097.0, 664.0, 52.0, 22.0 ],
+					"text" : "$1 1000"
 				}
 
 			}
@@ -252,8 +341,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 978.0, 709.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 1097.0, 709.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -264,7 +353,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 809.0, 664.0, 52.0, 22.0 ],
+					"patching_rect" : [ 887.0, 664.0, 52.0, 22.0 ],
 					"text" : "$1 1000"
 				}
 
@@ -276,8 +365,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 809.0, 709.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 887.0, 709.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -294,7 +383,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 182.0, 520.0, 50.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 179.0, 384.0, 50.0, 22.0 ]
+					"presentation_rect" : [ 291.0, 384.0, 50.0, 22.0 ]
 				}
 
 			}
@@ -311,7 +400,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 163.5, 483.0, 50.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 179.0, 360.0, 50.0, 22.0 ]
+					"presentation_rect" : [ 291.0, 360.0, 50.0, 22.0 ]
 				}
 
 			}
@@ -328,7 +417,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 124.0, 520.0, 50.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 97.0, 384.0, 50.0, 22.0 ]
+					"presentation_rect" : [ 153.0, 384.0, 50.0, 22.0 ]
 				}
 
 			}
@@ -345,7 +434,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 105.5, 483.0, 50.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 97.0, 360.0, 50.0, 22.0 ]
+					"presentation_rect" : [ 153.0, 360.0, 50.0, 22.0 ]
 				}
 
 			}
@@ -449,8 +538,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 1055.0, 436.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 1055.0, 436.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -461,8 +550,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 979.0, 436.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 979.0, 436.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -473,8 +562,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 810.0, 436.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 810.0, 436.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -485,8 +574,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 734.0, 436.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 734.0, 436.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -497,8 +586,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 565.0, 432.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 565.0, 432.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -509,8 +598,8 @@
 					"numinlets" : 3,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
-					"patching_rect" : [ 489.0, 432.0, 40.0, 22.0 ],
-					"text" : "line"
+					"patching_rect" : [ 489.0, 432.0, 109.0, 22.0 ],
+					"text" : "line @floatoutput 1"
 				}
 
 			}
@@ -547,9 +636,9 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "float" ],
-					"patching_rect" : [ 318.5, 689.5, 80.0, 13.0 ],
+					"patching_rect" : [ 315.5, 843.0, 80.0, 13.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 179.0, 195.0, 80.0, 163.0 ]
+					"presentation_rect" : [ 291.0, 195.0, 80.0, 163.0 ]
 				}
 
 			}
@@ -560,9 +649,9 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "float" ],
-					"patching_rect" : [ 236.5, 689.5, 80.0, 13.0 ],
+					"patching_rect" : [ 233.5, 843.0, 80.0, 13.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 97.0, 195.0, 80.0, 163.0 ]
+					"presentation_rect" : [ 153.0, 195.0, 80.0, 163.0 ]
 				}
 
 			}
@@ -573,7 +662,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "float" ],
-					"patching_rect" : [ 154.5, 689.5, 80.0, 13.0 ],
+					"patching_rect" : [ 151.5, 843.0, 80.0, 13.0 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 15.0, 195.0, 80.0, 163.0 ]
 				}
@@ -622,8 +711,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 219.0, 248.0, 45.0, 22.0 ],
-					"text" : "adc~ 3"
+					"patching_rect" : [ 219.0, 248.0, 52.0, 22.0 ],
+					"text" : "adc~ 66"
 				}
 
 			}
@@ -634,8 +723,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 126.0, 248.0, 45.0, 22.0 ],
-					"text" : "adc~ 2"
+					"patching_rect" : [ 126.0, 248.0, 52.0, 22.0 ],
+					"text" : "adc~ 65"
 				}
 
 			}
@@ -694,8 +783,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 303.0, 32.0, 45.0, 22.0 ],
-					"text" : "adc~ 3"
+					"patching_rect" : [ 303.0, 32.0, 52.0, 22.0 ],
+					"text" : "adc~ 66"
 				}
 
 			}
@@ -706,8 +795,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 166.0, 32.0, 45.0, 22.0 ],
-					"text" : "adc~ 2"
+					"patching_rect" : [ 166.0, 32.0, 52.0, 22.0 ],
+					"text" : "adc~ 65"
 				}
 
 			}
@@ -2336,7 +2425,7 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 29.0, 685.0, 94.0, 22.0 ],
+					"patching_rect" : [ 25.5, 838.0, 94.0, 22.0 ],
 					"text" : "mc.dac~ 1 2 5 6"
 				}
 
@@ -2670,16 +2759,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-2", 0 ],
-					"order" : 1,
-					"source" : [ "obj-3", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
-					"destination" : [ "obj-85", 0 ],
-					"order" : 0,
+					"destination" : [ "obj-47", 0 ],
 					"source" : [ "obj-3", 0 ]
 				}
 
@@ -2783,16 +2863,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-2", 0 ],
-					"order" : 1,
-					"source" : [ "obj-4", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
-					"destination" : [ "obj-88", 0 ],
-					"order" : 0,
+					"destination" : [ "obj-49", 0 ],
 					"source" : [ "obj-4", 0 ]
 				}
 
@@ -2836,6 +2907,13 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-2", 0 ],
+					"source" : [ "obj-47", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-45", 0 ],
 					"order" : 2,
 					"source" : [ "obj-48", 0 ]
@@ -2861,15 +2939,13 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-2", 0 ],
-					"order" : 1,
-					"source" : [ "obj-5", 0 ]
+					"source" : [ "obj-49", 0 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-89", 0 ],
-					"order" : 0,
+					"destination" : [ "obj-65", 0 ],
 					"source" : [ "obj-5", 0 ]
 				}
 
@@ -2978,6 +3054,13 @@
 				"patchline" : 				{
 					"destination" : [ "obj-64", 0 ],
 					"source" : [ "obj-62", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-2", 0 ],
+					"source" : [ "obj-65", 0 ]
 				}
 
 			}
@@ -3172,7 +3255,10 @@
 			}
  ],
 		"parameters" : 		{
+			"obj-47" : [ "mc.live.gain~", "mc.live.gain~", 0 ],
+			"obj-49" : [ "mc.live.gain~[1]", "mc.live.gain~", 0 ],
 			"obj-58" : [ "Dry/Wet", "Dry/Wet", 0 ],
+			"obj-65" : [ "mc.live.gain~[2]", "mc.live.gain~", 0 ],
 			"parameterbanks" : 			{
 				"0" : 				{
 					"index" : 0,

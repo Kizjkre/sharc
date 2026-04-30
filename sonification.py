@@ -38,7 +38,7 @@ from pythonosc import udp_client
 OSC_IP   = "127.0.0.1"
 OSC_PORT = 57120          # change to match your receiver (SuperCollider=57120, Max/MSP=default varies)
 
-STEP_SECONDS = 1.0        # time per day
+STEP_SECONDS = 1.0 / 6.0  # time per day
 
 SCRIPT_DIR = Path(__file__).parent
 FILENAMES = [
@@ -123,6 +123,7 @@ def main():
                 next_date = min(future_dates)
                 days_until = (next_date - date).days
                 seconds_until = days_until * STEP_SECONDS
+                seconds_until = 20.0 if seconds_until > 20.0 else seconds_until
             else:
                 seconds_until = -1.0  # no future sightings
 

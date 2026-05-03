@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 0.0, -52.0, 640.0, 532.0 ],
+		"rect" : [ 0.0, -156.0, 640.0, 636.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -527,7 +527,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
 					"patching_rect" : [ 29.0, 214.0, 40.0, 22.0 ],
-					"text" : "*~ 0.1"
+					"text" : "*~ 0.6"
 				}
 
 			}
@@ -631,45 +631,6 @@
 			}
 , 			{
 				"box" : 				{
-					"id" : "obj-89",
-					"maxclass" : "meter~",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "float" ],
-					"patching_rect" : [ 315.5, 843.0, 80.0, 13.0 ],
-					"presentation" : 1,
-					"presentation_rect" : [ 291.0, 195.0, 80.0, 163.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-88",
-					"maxclass" : "meter~",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "float" ],
-					"patching_rect" : [ 233.5, 843.0, 80.0, 13.0 ],
-					"presentation" : 1,
-					"presentation_rect" : [ 153.0, 195.0, 80.0, 163.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-85",
-					"maxclass" : "meter~",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "float" ],
-					"patching_rect" : [ 151.5, 843.0, 80.0, 13.0 ],
-					"presentation" : 1,
-					"presentation_rect" : [ 15.0, 195.0, 80.0, 163.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
 					"id" : "obj-84",
 					"maxclass" : "newobj",
 					"numinlets" : 0,
@@ -711,8 +672,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 219.0, 248.0, 52.0, 22.0 ],
-					"text" : "adc~ 66"
+					"patching_rect" : [ 219.0, 248.0, 45.0, 22.0 ],
+					"text" : "adc~ 2"
 				}
 
 			}
@@ -723,8 +684,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 126.0, 248.0, 52.0, 22.0 ],
-					"text" : "adc~ 65"
+					"patching_rect" : [ 126.0, 248.0, 45.0, 22.0 ],
+					"text" : "adc~ 1"
 				}
 
 			}
@@ -736,7 +697,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
 					"patching_rect" : [ 50.0, 248.0, 45.0, 22.0 ],
-					"text" : "adc~ 1"
+					"text" : "adc~ 7"
 				}
 
 			}
@@ -783,8 +744,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 303.0, 32.0, 52.0, 22.0 ],
-					"text" : "adc~ 66"
+					"patching_rect" : [ 303.0, 32.0, 45.0, 22.0 ],
+					"text" : "adc~ 2"
 				}
 
 			}
@@ -795,8 +756,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 166.0, 32.0, 52.0, 22.0 ],
-					"text" : "adc~ 65"
+					"patching_rect" : [ 166.0, 32.0, 45.0, 22.0 ],
+					"text" : "adc~ 1"
 				}
 
 			}
@@ -808,7 +769,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
 					"patching_rect" : [ 29.0, 32.0, 45.0, 22.0 ],
-					"text" : "adc~ 1"
+					"text" : "adc~ 7"
 				}
 
 			}
@@ -2426,7 +2387,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 25.5, 838.0, 94.0, 22.0 ],
-					"text" : "mc.dac~ 1 2 5 6"
+					"text" : "mc.dac~ 1 2 3 4"
 				}
 
 			}
